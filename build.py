@@ -717,7 +717,7 @@ AGE_WELL = page_head("Fitness &amp; Wellness · Healthy Aging", "Age Well &amp; 
         </div>
         <aside class="reveal">
           <figure style="margin:0;position:sticky;top:100px">
-            <a class="btn btn--gold" href="https://www.eventbrite.com/e/age-well-vibrantly-registration-2004554484424" target="_blank" rel="noopener" style="display:block;text-align:center;margin-bottom:1rem">REGISTER HERE</a>
+            <a class="btn btn--gold" href="https://www.eventbrite.com/e/age-well-vibrantly-registration-2005630643244" target="_blank" rel="noopener" style="display:block;text-align:center;margin-bottom:1rem">REGISTER HERE</a>
             <a href="assets/img/fitness/age-well-vibrantly-2027.jpg" target="_blank" rel="noopener">
               <img src="assets/img/fitness/age-well-vibrantly-2027.jpg" alt="Age Well &amp; Vibrantly — 6-week educational program flyer. Begins January 11, 2027. Only $30 one-time fee. A behavioral program, not a diet; Mon&ndash;Fri exercise sessions; the closest thing to having a personal trainer; avoid dementia &amp; Alzheimer&rsquo;s; smart food choices; recipe ideas; and a supportive community — all on a private Facebook page. www.JenniferBrownStudio.fit" loading="lazy" style="width:100%;border-radius:12px;box-shadow:var(--shadow-md)">
             </a>
