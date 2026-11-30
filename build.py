@@ -730,6 +730,7 @@ AGE_WELL = page_head("Fitness &amp; Wellness · Healthy Aging", "Age Well &amp; 
 
 # ===================== PERFORMING: PERFORMANCE DATES =====================
 _PERFS = [
+    ("Nov 20, 2026", '<a href="https://www.facebook.com/photo/?fbid=40467738686204434&amp;set=pcb.40467741536204149" target="_blank" rel="noopener" style="text-decoration:underline">&ldquo;Not My Cup of Tea&rdquo;</a> &mdash; TANYS Festival, hosted by Rome Community Theater'),
     ("Oct 2&ndash;3, 2026", '<a href="https://www.facebook.com/share/p/1DwjXyzSxW/" target="_blank" rel="noopener" style="text-decoration:underline">&ldquo;The Old Married Couple&rdquo;</a> &amp; <a href="https://www.facebook.com/share/p/1DwjXyzSxW/" target="_blank" rel="noopener" style="text-decoration:underline">&ldquo;Not My Cup of Tea&rdquo;</a> &mdash; Rome Community Theater'),
     ("Apr 26, 2026", '<a href="https://www.facebook.com/share/p/1GSmxo2XM2/" target="_blank" rel="noopener" style="text-decoration:underline">&ldquo;The Lion, the Witch &amp; the Wardrobe&rdquo;</a> &mdash; Unity Hall, Barneveld, NY'),
     ("Apr 20, 2026", '<a href="https://www.facebook.com/share/p/1E62bDKh7D/" target="_blank" rel="noopener" style="text-decoration:underline">&ldquo;The Lion, the Witch &amp; the Wardrobe&rdquo;</a> &mdash; ESTA Festival, Chesapeake College, MD'),
