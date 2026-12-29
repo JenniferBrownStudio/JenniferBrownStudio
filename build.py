@@ -615,6 +615,14 @@ PERSONAL_TRAINING = page_head("Fitness · Training", "Personal Training",
         </div>
         <aside class="reveal">
           <img src="assets/img/portfolio/fitness/wall.jpg" alt="Bodyweight wall workout" style="border-radius:12px;box-shadow:var(--shadow-md);margin-bottom:1.5rem">
+          <div class="rate" style="margin-bottom:1rem">
+            <h4>90 Day Boot Camp <span class="price" style="float:right">$1,400</span></h4>
+            <ul style="list-style:disc;padding-left:1.2rem">
+              <li style="display:list-item">45 sessions, however works best for your schedule</li>
+              <li style="display:list-item">Each session is 45 mins</li>
+              <li style="display:list-item"><a href="nutrition.html" style="text-decoration:underline">Nutrition Coaching</a> included</li>
+            </ul>
+          </div>
           <div class="rate">
             <h4>One-on-one · per 1-hr session</h4>
             <ul>
