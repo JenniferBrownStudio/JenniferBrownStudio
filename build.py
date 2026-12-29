@@ -634,7 +634,7 @@ PERSONAL_TRAINING = page_head("Fitness · Training", "Personal Training",
             <h4>One-on-one · per 1-hr session</h4>
             <ul>
               <li>Single session <span class="price">$75</span></li>
-              <li>5 sessions <span class="price">$70 <small>ea ($350)</small></span></li>
+              <li>5 sessions <span class="price">$350 <small>($70 ea)</small></span></li>
             </ul>
           </div>
           <div class="rate" style="margin-top:1rem">
