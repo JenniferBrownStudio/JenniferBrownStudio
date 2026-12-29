@@ -641,7 +641,7 @@ PERSONAL_TRAINING = page_head("Fitness · Training", "Personal Training",
             <h4>Train with a friend · per session</h4>
             <ul>
               <li>Single session <span class="price">$90</span></li>
-              <li>5 sessions <span class="price">$80 <small>ea ($400)</small></span></li>
+              <li>5 sessions <span class="price">$400 <small>($80 ea)</small></span></li>
             </ul>
           </div>
           <p class="note" style="margin-top:1rem">Training is available one-on-one, in person near Rome, NY or online (Zoom or FaceTime) &mdash; and pairs naturally with <a href="nutrition.html">Nutrition Coaching</a>.</p>
