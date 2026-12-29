@@ -623,6 +623,13 @@ PERSONAL_TRAINING = page_head("Fitness · Training", "Personal Training",
               <li style="display:list-item"><a href="nutrition.html" style="text-decoration:underline">Nutrition Coaching</a> included</li>
             </ul>
           </div>
+          <div class="rate" style="margin-bottom:1rem">
+            <h4>20 Day Reset <span class="price" style="float:right">$700</span></h4>
+            <ul style="list-style:disc;padding-left:1.2rem">
+              <li style="display:list-item">10 sessions, however works best for your schedule</li>
+              <li style="display:list-item"><a href="nutrition.html" style="text-decoration:underline">Nutrition Coaching</a> included</li>
+            </ul>
+          </div>
           <div class="rate">
             <h4>One-on-one · per 1-hr session</h4>
             <ul>
